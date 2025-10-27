@@ -1,0 +1,4 @@
+pypdf
+customtkinter
+pillow
+pystray
